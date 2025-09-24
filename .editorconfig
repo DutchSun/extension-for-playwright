@@ -1,0 +1,23 @@
+# EditorConfig is awesome: https://EditorConfig.org
+
+# 顶层配置文件，停止向上搜索
+root = true
+
+# 通用设置适用于所有文件
+[*]
+charset = utf-8                  # 文件编码
+end_of_line = lf                  # 换行符风格（lf | cr | crlf）
+indent_style = space              # 缩进风格（tab | space）
+indent_size = 2                   # 缩进大小
+trim_trailing_whitespace = true   # 删除行尾空格
+insert_final_newline = true       # 文件末尾保留空行
+
+# 特定文件类型设置
+[*.md]
+trim_trailing_whitespace = false  # Markdown文件不删除行尾空格（某些换行需要）
+
+[Makefile]
+indent_style = tab                # Makefile必须使用tab缩进
+
+[*.{js,jsx,ts,tsx}]
+indent_size = 2                   # JS/TS项目通常使用2空格
